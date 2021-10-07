@@ -85,3 +85,12 @@ Ajoute `effetData.amount` à `player.stamina` sans dépasser `player.maxStamina`
     3 // montant à ajouter
 ]
 ```
+
+## HURT
+
+```
+"effect": "HURT",
+"effectData":
+[
+    3 // montant à supprimer
+]
