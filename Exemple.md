@@ -1,0 +1,135 @@
+```json
+{
+    "gameInfos":
+    {
+        "title": "Julien est triste",
+        "startNumber": 0,
+        "maxDice": 9,
+        "maxSkill": 5,
+        "showTitle": true,
+        "showPlayerAbility": false,
+        "showPlayerStamina": false,
+        "showPlayerSkills": true,
+        "showPlayerGold": true,
+        "showPlayerInventory": true,
+        "showPlayerSpecial": false
+    },
+    "gameplay":
+    {
+        "skills":
+        [
+            {"name": "camouflage", "stats": [0, 0]},
+            {"name": "chasse", "stats": [0, 0]},
+            {"name": "sixième sens", "stats": [0, 0]},
+            {"name": "orientation", "stats": [0, 0]},
+            {"name": "guerison", "stats": [0, 0]},
+            {"name": "maître des armes", "stats": [0, 0]},
+            {"name": "bouclier", "stats": [0, 0]},
+            {"name": "puissance", "stats": [2, 0]},
+            {"name": "communication animale", "stats": [0, 0]},
+            {"name": "maîtrise", "stats": [0, 0]}
+        ],
+        "objectsInventory": [
+            {"name": "tunique", "type": "inventory", "data": [0, 0, 0, 0]},
+            {"name": "cape de Seigneur Kaï", "type": "inventory", "data": [0, 0, 0, 0]},
+            {"name": "hache", "type": "inventory", "data": [0, 0, 0, 0]},
+            {"name": "gameboy", "type": "inventory", "data": [0, 0, 0, 0]}
+        ],
+        "objectsSpecial":
+        [
+            {"name": "épée", "type": "special", "data": [2, 0, 0, 0]},
+            {"name": "casque", "type": "special", "data": [0, 2, 0, 0]},
+            {"name": "cote de mailles", "type": "special", "data": [0, 4, 0, 0]},
+            {"name": "bourse de cuir", "type": "special", "data": [0, 0, 12, 0]},
+            {"name": "panier garnis", "type": "special", "data": [0, 0, 0, 2]},
+            {"name": "carte", "type": "special", "data": [0, 0, 0, 0]}
+        ]
+    },
+    "player":
+    {
+        "ability": "RANDOM,10,DICE",
+        "stamina": "RANDOM,20,DICE",
+        "meal": 1,
+        "gold": "RANDOM,0,DICE",
+        "inventory":
+        [
+            "RANDOM_IN_CLASS_UNIQUE",
+            "RANDOM_IN_CLASS_UNIQUE",
+            "RANDOM_IN_CLASS_UNIQUE",
+            "RANDOM_IN_CLASS_UNIQUE"
+        ],
+        "special":
+        [
+            "RANDOM_IN_CLASS_UNIQUE"
+        ],
+        "skills":
+        [
+            "RANDOM_IN_CLASS_UNIQUE",
+            "RANDOM_IN_CLASS_UNIQUE",
+            "RANDOM_IN_CLASS_UNIQUE",
+            "RANDOM_IN_CLASS_UNIQUE",
+            "RANDOM_IN_CLASS_UNIQUE"
+        ]
+    },
+    "dialogs":
+    [
+        {
+            "title": "Julien ce FDP",
+            "body": "\"Putain j'ai cassé mon vélo, nsm...\"",
+            "action": "Choisissez quoi lui répondre",
+            "buttons":
+            [
+                {
+                    "text": "<i>L'instulter en lui disant qu'il est maaaaauvaaaais Jaaaackkkk</i>",
+                    "goToIndex": 1,
+                    "effect": "ADD_OBJECT",
+                    "effectData": ["inventory", {"name": "poulet congelé couvert de sang", "type": "inventory", "data": [-10, 0, 0, 0]}]
+                },
+                {
+                    "text": "<i>Lui donner votre <b>GameBoy</b></i>",
+                    "goToIndex": 3,
+                    "condition": "OBJECT",
+                    "conditionData": [true, "inventory", "gameboy"],
+                    "effect": "REMOVE_OBJECT",
+                    "effectData": ["inventory", "gameboy"]
+                },
+                {
+                    "text": "<i>Utiliser <b>Sixième Sens</b> pour savoir quoi faire</i>",
+                    "goToIndex": 2,
+                    "condition": "SKILL",
+                    "conditionData": [true, "sixième sens"]
+                },
+                {
+                    "text": "<i>Lui jeter 3 golds au visage</i>",
+                    "goToIndex": 4,
+                    "condition": "GOLD",
+                    "conditionData": [true, 3],
+                    "effect": "ADD_GOLD",
+                    "effectData": [3]
+                }
+            ],
+            "img": "img/isaac.png",
+            "background": "img/house.jpg"
+        },
+        {
+            "body": "<b>Julien</b> a mal pris votre réponse et vous a assomé avec un poulet congelé qui se trouvait par terre. <i>Poulet ajouté à votre inventaire.</i>",
+            "img": "img/grave.png",
+            "background": "img/house.jpg"
+        },
+        {
+            "body": "Vous tendez un kebab à <b>Julien</b>, ce dernier vous regarde dans les yeux : \"Merci tu es mon héros, j'adore les kebabs\". Puis vous vous envolez à dos de dragon.",
+            "img": "img/dragon.png",
+            "background": "img/city.jpg"
+        },
+        {
+            "body": "Vous donnez votre GameBoy à <b>Julien</b>. \"Merci, mais j'suis pro Sony. Vive Ratchet & Clank !\".",
+            "img": "img/ratchet.png",
+            "background": "img/playstation.jpg"
+        },
+        {
+            "body": "Surpris, <b>Julien</b> vous regarde fixement, puis sors quelque chose de sa poche. \"Tiens, avec les interets ça fait 6 golds\". <i>+3 Golds (bha oui, réfléchis, t'en a lancé 3)</i>",
+            "img": "img/picsou.png",
+            "background": "img/money.jpg"
+        }
+    ]
+}```
