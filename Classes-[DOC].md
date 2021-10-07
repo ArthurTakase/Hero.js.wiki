@@ -1,4 +1,4 @@
-#### Skills
+## Skills
 
 ```
 "name": "nom de la compétence",
@@ -9,7 +9,7 @@
 ]
 ```
 
-#### Objects
+## Objects
 
 ```
 "name": "nom de l'objet",
@@ -23,7 +23,7 @@
 ]
 ```
 
-#### Button
+## Button
 
 Le bouton créé ici est un bouton sans options supplementaires. Pour plus d'infos, rendez-vous dans la partie CONDITIONS et EFFETS. Les textes générés sont adaptés en HTML, les balises de formatage sont donc aussi disponibles (<\i>, <\b>, <\u>, etc...).
 
@@ -32,7 +32,7 @@ Le bouton créé ici est un bouton sans options supplementaires. Pour plus d'inf
 "goToIndex": 1 // index du dialogue à jouer si ce bouton est cliqué
 ```
 
-#### Dialogs
+## Dialogs
 
 Les textes générés sont adaptés en HTML, les balises de formatage sont donc aussi disponibles (<\i>, <\b>, <\u>, etc...).
 
@@ -48,7 +48,7 @@ Les textes générés sont adaptés en HTML, les balises de formatage sont donc 
 "background": "img/house.jpg" // image de fond
 ```
 
-#### Player
+## Player
 
 Si `player` est initialisé à `null`, alors la partie n'aura pas l'HUD correspondant au joueur. Cela peut servir pour un Visual Novel plus simpliste. Pour remplir les listes, vous pouvez vous servir dans celles générées dans la partie `gameplay` ou simplement générer un nouvel objet.
 
