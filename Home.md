@@ -5,7 +5,3 @@ Vous pouvez voir l'avancée du projet en allant sur la branche "develop" du proj
 
 Le but de ce projet est de permettre la création simple et rapide de Visual Novel (d'un simple Doki Doki à un micro JDR avec systeme de combats) sans coder.
 En effet, tous les codes importants se trouvent dans le moteur, les utilisateurs n'ont qu'à écrire un simple fichier json avec les informations de leur jeu.
-
-## Exemple
-
-Un exemple d'utilisation de Hero.js se trouve dans le fichier `gameExemple.json`.
