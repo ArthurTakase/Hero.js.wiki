@@ -74,7 +74,7 @@ Ajoute un objet dans l'un des inventaires du joueur lors du passage à la scène
 
 ## ADD_STAMINA
 
-Ajoute de la stamina et change `player.staminaMax`.
+Ajoute de la stamina et change `player.maxStamina`.
 
 ```
 "effect": "ADD_STAMINA",
@@ -98,6 +98,18 @@ Ajoute de la stamina et change `player.staminaMax`.
 
 ```
 "effect": "ADD_ABILITY",
+"effectData":
+[
+    3 // montant à ajouter
+]
+```
+
+## HEAL
+
+Ajoute `effetData.amount` à `player.stamina` sans dépasser `player.maxStamina`.
+
+```
+"effect": "HEAL",
 "effectData":
 [
     3 // montant à ajouter
