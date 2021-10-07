@@ -20,6 +20,16 @@ Ajoute un objet dans l'un des inventaires du joueur lors du passage à la scène
 ]
 ```
 
+## REMOVE_MEAL
+
+```
+"effect": "REMOVE_MEAL",
+"effectData":
+[
+    1 // montant à supprimer
+]
+```
+
 ## ADD_MEAL
 
 ```
