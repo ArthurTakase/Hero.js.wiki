@@ -61,3 +61,45 @@ Ajoute un objet dans l'un des inventaires du joueur lors du passage à la scène
     3 // montant à ajouter
 ]
 ```
+
+## REMOVE_STAMINA
+
+```
+"effect": "REMOVE_STAMINA",
+"effectData":
+[
+    1 // montant à supprimer
+]
+```
+
+## ADD_STAMINA
+
+Ajoute de la stamina et change `player.staminaMax`.
+
+```
+"effect": "ADD_STAMINA",
+"effectData":
+[
+    3 // montant à ajouter
+]
+```
+
+## REMOVE_ABILITY
+
+```
+"effect": "REMOVE_ABILITY",
+"effectData":
+[
+    1 // montant à supprimer
+]
+```
+
+## ADD_ABILITY
+
+```
+"effect": "ADD_ABILITY",
+"effectData":
+[
+    3 // montant à ajouter
+]
+```
