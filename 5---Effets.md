@@ -15,38 +15,6 @@ Supprime un objet d'un inventaire du joueur lors du passage à la scène suivant
 Ajoute un objet dans l'un des inventaires du joueur lors du passage à la scène suivante. Ajoute également ses effets sur le joueur. Utilisation des mots clefs autorisée.
 ```
 "effect": "REMOVE_OBJECT",
-"effectData":
-[
-  "inventory", // "special" -> inventaire à remplir
-  "gameboy", // item à ajouter
-]
-```
-
-## REMOVE_GOLD
-
-```
-"effect": "REMOVE_GOLD",
-"effectData":
-[
-    10 // montant à supprimer
-]
-```
-
-## ADD_GOLD
-
-```
-"effect": "ADD_GOLD",
-"effectData":
-[
-    10 // montant à ajouter
-]
-```
-
-## REMOVE_MEAL
-
-```
-"effect": "REMOVE_MEAL",
-"effectData":
 [
     1 // montant à supprimer
 ]
@@ -64,6 +32,8 @@ Ajoute un objet dans l'un des inventaires du joueur lors du passage à la scène
 
 ## REMOVE_STAMINA
 
+Baisse la valeur de `player.maxStamina`.
+
 ```
 "effect": "REMOVE_STAMINA",
 "effectData":
@@ -74,7 +44,7 @@ Ajoute un objet dans l'un des inventaires du joueur lors du passage à la scène
 
 ## ADD_STAMINA
 
-Ajoute de la stamina et change `player.maxStamina`.
+Augmente la valeur de `player.maxStamina`.
 
 ```
 "effect": "ADD_STAMINA",
