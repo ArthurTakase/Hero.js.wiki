@@ -104,3 +104,9 @@ Ajoute `effetData.amount` à `player.stamina` sans dépasser `player.maxStamina`
 [
     3 // montant à supprimer
 ]
+
+## RESTART
+
+```
+"effect": "RESTART"
+```
