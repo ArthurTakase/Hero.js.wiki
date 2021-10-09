@@ -5,14 +5,7 @@
         "title": "Julien est triste",
         "startNumber": 0,
         "maxDice": 9,
-        "maxSkill": 5,
-        "showTitle": true,
-        "showPlayerAbility": false,
-        "showPlayerStamina": false,
-        "showPlayerSkills": true,
-        "showPlayerGold": true,
-        "showPlayerInventory": true,
-        "showPlayerSpecial": false
+        "maxSkill": 5
     },
     "gameplay":
     {
@@ -50,11 +43,9 @@
         "ability": "RANDOM,10,DICE",
         "stamina": "RANDOM,20,DICE",
         "meal": 1,
-        "gold": "RANDOM,0,DICE",
+        "gold": "RANDOM,0,5",
         "inventory":
         [
-            "RANDOM_IN_CLASS_UNIQUE",
-            "RANDOM_IN_CLASS_UNIQUE",
             "RANDOM_IN_CLASS_UNIQUE",
             "RANDOM_IN_CLASS_UNIQUE"
         ],
@@ -74,9 +65,9 @@
     "dialogs":
     [
         {
-            "title": "Julien ce FDP",
-            "body": "\"Putain j'ai cassé mon vélo, nsm...\"",
-            "action": "Choisissez quoi lui répondre",
+            "title": "Grunlack",
+            "body": "\"Putain j'ai cassé mon vélo...\"",
+            "action": "Que voulez-vous faire ?",
             "buttons":
             [
                 {
@@ -86,7 +77,7 @@
                     "effectData": ["inventory", {"name": "poulet congelé couvert de sang", "type": "inventory", "data": [-10, 0, 0, 0]}]
                 },
                 {
-                    "text": "<i>Lui donner votre <b>GameBoy</b></i>",
+                    "text": "<i>Lui donner votre <span class='item'>GameBoy</span></i>",
                     "goToIndex": 3,
                     "condition": "OBJECT",
                     "conditionData": [true, "inventory", "gameboy"],
@@ -94,13 +85,15 @@
                     "effectData": ["inventory", "gameboy"]
                 },
                 {
-                    "text": "<i>Utiliser <b>Sixième Sens</b> pour savoir quoi faire</i>",
+                    "text": "<i>Utiliser <span class='skill'>Sixième Sens</span> pour savoir quoi faire</i>",
                     "goToIndex": 2,
                     "condition": "SKILL",
-                    "conditionData": [true, "sixième sens"]
+                    "conditionData": [true, "sixième sens"],
+                    "effect": "REMOVE_MEAL",
+                    "effectData": [1]
                 },
                 {
-                    "text": "<i>Lui jeter 3 golds au visage</i>",
+                    "text": "<i>Lui jeter <span class='amount'>3 golds</span> au visage</i>",
                     "goToIndex": 4,
                     "condition": "GOLD",
                     "conditionData": [true, 3],
@@ -112,24 +105,28 @@
             "background": "img/house.jpg"
         },
         {
-            "body": "<b>Julien</b> a mal pris votre réponse et vous a assomé avec un poulet congelé qui se trouvait par terre. <i>Poulet ajouté à votre inventaire.</i>",
+            "body": "<b>Julien</b> a mal pris votre réponse et vous a assomé avec un poulet congelé qui se trouvait par terre. <span class='subtext'>Poulet ajouté à votre inventaire.</span></i>",
             "img": "img/grave.png",
-            "background": "img/house.jpg"
+            "background": "img/house.jpg",
+            "buttons": [{"text": "Recommencer", "goToIndex": 0, "effect": "RESTART"}]
         },
         {
             "body": "Vous tendez un kebab à <b>Julien</b>, ce dernier vous regarde dans les yeux : \"Merci tu es mon héros, j'adore les kebabs\". Puis vous vous envolez à dos de dragon.",
             "img": "img/dragon.png",
-            "background": "img/city.jpg"
+            "background": "img/city.jpg",
+            "buttons": [{"text": "Recommencer", "goToIndex": 0, "effect": "RESTART"}]
         },
         {
             "body": "Vous donnez votre GameBoy à <b>Julien</b>. \"Merci, mais j'suis pro Sony. Vive Ratchet & Clank !\".",
             "img": "img/ratchet.png",
-            "background": "img/playstation.jpg"
+            "background": "img/playstation.jpg",
+            "buttons": [{"text": "Recommencer", "goToIndex": 0, "effect": "RESTART"}]
         },
         {
             "body": "Surpris, <b>Julien</b> vous regarde fixement, puis sors quelque chose de sa poche. \"Tiens, avec les interets ça fait 6 golds\". <i>+3 Golds (bha oui, réfléchis, t'en a lancé 3)</i>",
             "img": "img/picsou.png",
-            "background": "img/money.jpg"
+            "background": "img/money.jpg",
+            "buttons": [{"text": "Recommencer", "goToIndex": 0, "effect": "RESTART"}]
         }
     ]
 }```
