@@ -19,4 +19,7 @@ Des balises spécifiques à Hero.js sont aussi à votre disposition :
 
 |Balise|Exemple|
 |------|-------|
-|`subtext`|![enter image description here](https://media.discordapp.net/attachments/513278653254336513/896136259569852456/unknown.png)|
+|`subtext`|![](https://media.discordapp.net/attachments/513278653254336513/896136259569852456/unknown.png)|
+|`item`|![](https://media.discordapp.net/attachments/513278653254336513/896334951501418516/unknown.png)|
+|`amount`|![](https://media.discordapp.net/attachments/513278653254336513/896335046703718410/unknown.png)|
+|`skill`|![](https://media.discordapp.net/attachments/513278653254336513/896335003108126740/unknown.png)|
