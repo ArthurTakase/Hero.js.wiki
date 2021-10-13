@@ -6,8 +6,8 @@ Supprime un objet d'un inventaire du joueur lors du passage à la scène suivant
 "effect": "REMOVE_OBJECT",
 "effectData":
 [
-  "inventory", // "special" -> type d'inventaire à fouiller
-  "gameboy", // item à supprimer
+  "inventory",  // "special" -> type d'inventaire à fouiller
+  "gameboy",    // item à supprimer
 ]
 ```
 
@@ -110,4 +110,20 @@ Ajoute `effetData.amount` à `player.stamina` sans dépasser `player.maxStamina`
 
 ```
 "effect": "RESTART"
+```
+
+## FIGHT
+
+```
+"effect" : "FIGHT",
+"effectData" :
+[
+    15,                             // Ability de l'adversaire
+    "RANDOM,10, 10",                // Stamina de l'adversaire
+    [0, 50, 150, 0],                // Récompenses, [ability, heal, gold, meal]
+    1.2,                            // Multiplicateur des dégats du joueur
+    "img/isaac_2.png",              // Image de l'adversaire
+    "img/donjon.jpg",               // Fond du combat
+    "Julien démoniaque des enfers"  // Nom de l'adversaire
+]
 ```
