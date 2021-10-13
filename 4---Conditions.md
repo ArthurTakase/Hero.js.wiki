@@ -6,8 +6,8 @@ Vérifie si le joueur a l'argent requis pour passer à la scène suivante.
 "condition": "GOLD",
 "conditionData":
 [
-  true, // false -> vérifier supériorité
-  10 // -> Valeur barrière
+  true,   // false -> vérifier supériorité
+  10      // -> Valeur barrière
 ]
 ```
 
@@ -17,8 +17,8 @@ Vérifie si le joueur a le nombre de repas requis pour passer à la scène suiva
 "condition": "MEAL",
 "conditionData":
 [
-  true, // false -> vérifier supériorité
-  10 // -> Valeur barrière
+  true,   // false -> vérifier supériorité
+  10      // -> Valeur barrière
 ]
 ```
 
@@ -28,8 +28,8 @@ Vérifie si le joueur a la stamina requise pour passer à la scène suivante.
 "condition": "STAMINA",
 "conditionData":
 [
-  true, // false -> vérifier supériorité
-  10 // -> Valeur barrière
+  true,   // false -> vérifier supériorité
+  10      // -> Valeur barrière
 ]
 ```
 
@@ -39,8 +39,8 @@ Vérifie si le joueur a l'abilité requise pour passer à la scène suivante.
 "condition": "ABILITY",
 "conditionData":
 [
-  true, // false -> vérifier supériorité
-  10 // -> Valeur barrière
+  true,   // false -> vérifier supériorité
+  10      // -> Valeur barrière
 ]
 ```
 
@@ -50,8 +50,8 @@ Vérifie si le joueur possède la capacité demandée pour passer à la scène s
 "condition": "SKILL",
 "conditionData":
 [
-  true, // false -> est présent dans les compétences
-  "sixième sens" // -> nom du skill à chercher
+  true,            // false -> est présent dans les compétences
+  "sixième sens"   // -> nom du skill à chercher
 ]
 ```
 
@@ -61,8 +61,8 @@ Vérifie si le joueur possède l'objet demandé pour passer à la scène suivant
 "condition": "OBJECT",
 "conditionData":
 [
-  true, // false -> est présent dans l'inventaire
-  "inventory", // "special" -> type d'inventaire à fouiller
-  "gameboy" // -> nom de l'objet à chercher
+  true,          // false -> est présent dans l'inventaire
+  "inventory",   // "special" -> type d'inventaire à fouiller
+  "gameboy"      // -> nom de l'objet à chercher
 ]
 ```
