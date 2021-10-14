@@ -106,12 +106,6 @@ Ajoute `effetData.amount` à `player.stamina` sans dépasser `player.maxStamina`
 ]
 ```
 
-## RESTART
-
-```
-"effect": "RESTART"
-```
-
 ## FIGHT
 
 ```
