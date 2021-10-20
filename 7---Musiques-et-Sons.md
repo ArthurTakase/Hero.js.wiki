@@ -5,10 +5,10 @@ Pour modifier tout ça, il faudra rajouter la catégorie `music` à votre JSON :
 ```
 "music":
 {
-    "sound_hurt": "sound/sound1.mp3",    // Se lance à chaque coup que vous subissez
-    "sound_victory": null,               // Se lance quand vous gagnez un combat
-    "sound_defeat": null,                // Se lance quand vous perdez un combat
-    "music_fight": "sound/music2.mp3"    // Se lance automatiquement pour les combats (boucle)
+    "hurt": "sound/sound1.mp3",    // Se lance à chaque coup que vous subissez
+    "victory": null,               // Se lance quand vous gagnez un combat
+    "defeat": null,                // Se lance quand vous perdez un combat
+    "fight": "sound/music2.mp3"    // Se lance automatiquement pour les combats (boucle)
 }
 ```
 
