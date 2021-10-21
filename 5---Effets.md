@@ -121,3 +121,9 @@ Ajoute `effetData.amount` à `player.stamina` sans dépasser `player.maxStamina`
     "Julien démoniaque des enfers"  // Nom de l'adversaire
 ]
 ```
+
+## RESTART
+
+```
+"effect": "RESTART"
+```
