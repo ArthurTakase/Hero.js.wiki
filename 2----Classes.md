@@ -72,3 +72,12 @@ Si `player` est initialisé à `null`, alors la partie n'aura pas l'HUD correspo
   "RANDOM_IN_CLASS"
 ]
 ```
+
+## Sound & Music
+
+```
+[
+  "Lien direct du son",
+  volume                  // nombre entre 0 et 1
+]
+```
