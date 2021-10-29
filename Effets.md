@@ -14,9 +14,10 @@ Supprime un objet d'un inventaire du joueur lors du passage à la scène suivant
 ## ADD_OBJECT
 Ajoute un objet dans l'un des inventaires du joueur lors du passage à la scène suivante. Ajoute également ses effets sur le joueur. Utilisation des mots clefs autorisée.
 ```
-"effect": "REMOVE_OBJECT",
+"effect": "ADD_OBJECT",
 [
-    1 // montant à supprimer
+  "inventory",  // "special" -> type d'inventaire à fouiller
+  "gameboy",    // item à ajouter
 ]
 ```
 
