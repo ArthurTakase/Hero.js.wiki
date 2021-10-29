@@ -47,7 +47,8 @@ Les textes générés sont adaptés en HTML, les balises de formatage sont donc 
   // objet Button
 ],
 "img": "img/isaac.png",                     // OPTIONNEL, image au milieu de l'écran
-"background": "img/house.jpg"               // image de fond
+"background": "img/house.jpg",              // image de fond
+"animation": "shake"                        // Animation du dialogue
 ```
 
 ## Player
