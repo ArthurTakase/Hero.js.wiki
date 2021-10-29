@@ -29,7 +29,7 @@ Le bouton créé ici est un bouton sans options supplementaires. Pour plus d'inf
 
 ```
 "text": "texte du bouton",
-"goToIndex": 1  ,            // index du dialogue à jouer si ce bouton est cliqué
+"goToIndex": 1  ,            // OPTIONNEL, index du dialogue à jouer si ce bouton est cliqué (si null, -> suivant)
 "sound": ["url", volume]     // OPTIONNEL, se lance une fois après un clic
 ```
 
