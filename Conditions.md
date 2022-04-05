@@ -11,10 +11,10 @@ Vérifie si le joueur a l'argent requis pour passer à la scène suivante.
 ]
 ```
 
-## MEAL
-Vérifie si le joueur a le nombre de repas requis pour passer à la scène suivante.
+## EXTRA
+Vérifie si le joueur a le nombre d'extra requis pour passer à la scène suivante.
 ```
-"condition": "MEAL",
+"condition": "EXTRA",
 "conditionData":
 [
   true,   // false -> vérifier supériorité
