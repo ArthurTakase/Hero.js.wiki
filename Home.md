@@ -1,3 +1,5 @@
+# La documentation est en cours de réécriture, merci de revenir plus tard pour des informations à jour.
+
 Hero.js est un projet **OpenSource** de moteur de jeu de type Visual Novel.
 
 Le but de ce projet est de permettre la création simple et rapide de Visual Novel (d'un simple *Doki Doki* à un *micro JDR avec systeme de combats*) sans coder.
